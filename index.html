@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍴 Recipe Finder</h1>
+    <p>Find delicious recipes instantly</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#resultsSection">Recipes</a>
+    <a href="#favoritesSection">Favorites</a>
+</nav>
+
+<!-- SEARCH -->
+<section id="searchSection">
+    <h2>Search Recipes</h2>
+    <input type="text" id="searchInput" placeholder="Search by ingredient...">
+
+    <div class="filters">
+        <label><input type="checkbox" value="Breakfast"> Breakfast</label>
+        <label><input type="checkbox" value="Lunch"> Lunch</label>
+        <label><input type="checkbox" value="Dinner"> Dinner</label>
+        <label><input type="checkbox" value="Dessert"> Dessert</label>
+    </div>
+
+    <button id="searchBtn">Search</button>
+</section>
+
+<!-- RESULTS -->
+<section id="resultsSection">
+    <h2>Recipes</h2>
+    <div id="results" class="grid"></div>
+</section>
+
+<!-- FAVORITES -->
+<section id="favoritesSection">
+    <h2>⭐ Favorites</h2>
+    <div id="favorites" class="grid"></div>
+</section>
+
+<footer>
+    <p>© 2026 Recipe Finder | Web Technologies Assignment</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
